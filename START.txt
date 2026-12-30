@@ -1,0 +1,39 @@
+﻿DashBridge   /   60 × 40 × 15 mm
+Nominal fold-to-fold dimensions. Allow for card and glue thickness.
+Cut area 80 × 195 mm   ·   Added to sleeve width and height 1.5 mm
+
+Parts (oriented for the mat, cut quantities as listed)
+1. tray / Tray  ·  70 × 90 mm  × 1
+2. sleeve / Sleeve  ·  60 × 124 mm  × 1
+
+Use ONE edition and ONE format. Do not stack the two editions.
+PERF / Blade only. Blue perforations are individual strokes. Cut both blue and black. Disable auto-join, close gaps and extra perforation.
+Cut / bridge / minimum end margin  1.6 / 1.2 / 1.5 mm
+SCORE / Scoring tool required. Assign solid blue lines to Score or the box will be cut apart. Black is Cut.
+Check dimensions at 100% scale. Attach both layers of each part in place. Process the folds before the outline. Cut the 40 × 35 mm test piece first and try folding it.
+
+Assembly
+Fold the four tray walls up. Glue the four tapered ears inside the adjacent end walls.
+Fold the sleeve in one direction. Glue the narrow flap under the first panel.
+Dry fit with removable tape. Increase clearance if tight or reduce it if loose. Keep glue away from the sliding tray. Stock thickness, kerf and grain affect the fit.
+
+------------------
+
+DashBridge   /   60 × 40 × 15 mm
+标称折线间尺寸。未扣除卡纸厚度和粘贴层。
+可切范围 80 × 195 mm   ·   外套宽、高各增加 1.5 mm
+
+零件清单（旋转已计入，×2 请切两份）
+1. tray / 一体内托  ·  70 × 90 mm  × 1
+2. sleeve / 一体外套  ·  60 × 124 mm  × 1
+
+先选一套文件，再选一种格式。两套不要叠加。
+PERF / 无压痕笔。蓝色线由独立短线组成，与黑色外轮廓均设为切割。关闭自动连线、封口及二次打孔。
+短线 / 留桥 / 最小端距  1.6 / 1.2 / 1.5 mm
+SCORE / 有压痕工具。蓝色连续线必须改为压痕，否则会切断。黑色为切割。
+先核对外形尺寸，保持 100% 比例。每个零件单独固定两层的相对位置（Attach）。先处理折线再切轮廓。试切 40 × 35 mm 小片并试折。
+
+组装顺序
+内托折起四面，将四个斜角小耳粘到相邻端墙内侧。
+外套沿四条线同向折起，窄粘边贴到首面内侧。
+先用可移除胶带试装。外套过紧就增加余量，过松就减少。避免胶水粘住内托。卡纸厚度、刀缝与纸纹会影响成品。
