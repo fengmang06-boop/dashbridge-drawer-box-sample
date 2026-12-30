@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="124mm" viewBox="0 0 60 124">
+<path id="SCORE" fill="none" stroke="#1753af" stroke-width="0.1" d="M60 41.5L0 41.5 M60 58L0 58 M60 99.5L0 99.5 M60 116L0 116"/>
+<path id="CUT" fill="none" stroke="#141414" stroke-width="0.1" d="M60 0 L60 116 L58 124 L2 124 L0 116 L0 0 Z"/>
+</svg>
