@@ -1,2 +1,25 @@
-# dashbridge-drawer-box-sample
-Free 60 × 40 × 15 mm sliding drawer box template in SVG and DXF for small cutting mats. Blade perforations, score lines and a scale test.
+# A sliding drawer box for a small cutting mat
+
+[**Download the free SVG + DXF kit**](./Sample-60x40x15.zip?raw=true) · [Read assembly notes in English and Chinese](START.txt) · [Check another size online](https://dashbridge.comet-mink-8698.chatgpt.site/?utm_source=github#check)
+
+The box measures **60 × 40 × 15 mm** between fold lines. The largest piece needs a clear 60 × 124 mm cutting area, and the tray needs 70 × 90 mm. Check the machine's usable area after margins. Cut one tray and one sleeve. There is no sign-in or purchase required for these files.
+
+| Inner tray | Outer sleeve | Scale test |
+| --- | --- | --- |
+| ![Tray](2-SCORE-tool/1-tray-x1-70x90mm.svg) | ![Sleeve](2-SCORE-tool/2-sleeve-x1-60x124mm.svg) | ![Test piece](2-SCORE-tool/3-sample-x1-40x35mm.svg) |
+
+## Start with the 40 × 35 mm test piece
+
+1. Pick one folder and one format. The ZIP includes SVG and DXF for both methods. Use millimeters and keep the layers in position. If the test piece imports at a different size, correct the scale before cutting.
+2. With only a blade, choose **PERF**. Blue lines are separate short cuts with real gaps. Disable automatic joining. With a scoring tool, choose **SCORE** and assign solid blue lines to scoring. Cutting these lines would separate the panels. Black outlines are cut last.
+3. Fold the tray walls up. Glue each tapered tab inside the neighboring end wall. Wrap the sleeve, tape the seam temporarily and check the slide before gluing. Card thickness and glue affect clearance.
+
+## When the full pattern is too wide
+
+A 120 × 58 × 28 mm drawer needs a 114 × 176 mm tray blank. A cutter with only 105 × 195 mm usable cannot cut it even if you rotate it. Scaling down changes the box dimensions.
+
+A way to keep those dimensions is to cut a 58 × 176 mm center strip, two 36 × 136 mm side walls with glue tabs and two 97 × 120 mm sleeve halves. That gives five pieces, each inside the usable area. The free ZIP above is the smaller two-piece example.
+
+I made [DashBridge](https://dashbridge.comet-mink-8698.chatgpt.site/?utm_source=github) to calculate these splits. Checking a size is free. The optional **$4.90** offline generator exports custom dimensions and assembly notes. Files have been checked digitally. Physical cuts and third-party software imports are unverified.
+
+You may cut and sell physical boxes made from this free sample. Please link to this repository to share the files.
