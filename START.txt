@@ -7,6 +7,7 @@ Parts (oriented for the mat, cut quantities as listed)
 2. sleeve / Sleeve  ·  60 × 124 mm  × 1
 
 Use ONE edition and ONE format. Do not stack the two editions.
+Open CHECK-IMPORT.html after extraction. Check one full outline and the preview. A 30 × 26.25 mm coupon is at 75% scale. Import once to avoid repeated passes. Choose millimeters for DXF.
 PERF / Blade only. Blue perforations are individual strokes. Cut both blue and black. Disable auto-join, close gaps and extra perforation.
 Cut / bridge / minimum end margin  1.6 / 1.2 / 1.5 mm
 SCORE / Scoring tool required. Assign solid blue lines to Score or the box will be cut apart. Black is Cut. If layers merge, colors disappear or you cannot assign Score, stop and use PERF instead. The 40 × 35 mm test must stay in one piece with a fold 17.5 mm from the long edge.
@@ -28,6 +29,7 @@ DashBridge   /   60 × 40 × 15 mm
 2. sleeve / 一体外套  ·  60 × 124 mm  × 1
 
 先选一套文件，再选一种格式。两套不要叠加。
+解压打开 CHECK-IMPORT.html，核对导入后的单件外框和加工预览。试切片若为 30 × 26.25 mm，仅为 75%。只导入一份，重线会重复走刀。DXF 请选择毫米。
 PERF / 无压痕笔。蓝色线由独立短线组成，与黑色外轮廓均设为切割。关闭自动连线、封口及二次打孔。
 短线 / 留桥 / 最小端距  1.6 / 1.2 / 1.5 mm
 SCORE / 有压痕工具。蓝色连续线必须改为压痕，否则会切断。黑色为切割。导入后若分层或颜色消失、无法指定压痕，请停止，改用 PERF。40 × 35 mm 试切片应保持相连，折线距长边 17.5 mm。
