@@ -10,6 +10,14 @@ The box measures **60 × 40 × 15 mm** between fold lines. The largest piece nee
 | --- | --- | --- |
 | ![Tray](2-SCORE-tool/1-tray-x1-70x90mm-SCORE-DO-NOT-CUT-BLUE.svg) | ![Sleeve](2-SCORE-tool/2-sleeve-x1-60x124mm-SCORE-DO-NOT-CUT-BLUE.svg) | ![Test piece](2-SCORE-tool/3-sample-x1-40x35mm-SCORE-DO-NOT-CUT-BLUE.svg) |
 
+## Finish the box with a thank-you label
+
+Print a fixed 54 × 34 mm design on a full sheet of paper or sticker stock. [A4 PDF, 21 labels](./Favor-A4.pdf?raw=true) · [US Letter PDF, 20 labels](./Favor-Letter.pdf?raw=true). Trim by hand. Check the flat face after assembly. On a 60 × 40 mm face this leaves 3 mm on each side.
+
+Print a plain-paper proof at Actual Size. The scale bar must be 50 mm. If it is 48 mm, the print is 4% too small. Check paper size and turn off Fit before trying again. These are digital checks only. No physical printer or cutter has been tested here.
+
+[Calculate full sheets for other sizes](https://dashbridge.comet-mink-8698.chatgpt.site/favor-labels?utm_source=github). For 206 labels measuring 3 × 1 inches, use 76.2 × 25.4 mm. This grid needs 12 A4 sheets plus any test prints. The two free PDFs are fixed samples. Personalizing 1–250 labels per PDF is included in the optional $4.90 DashBridge offline kit.
+
 ## Start with the 40 × 35 mm test piece
 
 [**Download just the blade test SVG**](1-PERF-blade/3-sample-x1-40x35mm.svg?raw=true)
