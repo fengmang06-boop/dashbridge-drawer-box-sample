@@ -2,6 +2,8 @@
 
 [**Download the free SVG + DXF kit**](./Sample-60x40x15.zip?raw=true) · [Read assembly notes in English and Chinese](START.txt) · [Check another size online](https://dashbridge.comet-mink-8698.chatgpt.site/?utm_source=github#check)
 
+**Use Sample-60x40x15.zip for cutting.** The repository also keeps older filenames for existing links. Files with and without the SCORE-DO-NOT-CUT-BLUE suffix are the same drawings. Loading both can cause two passes over the same path. Never import the entire repository.
+
 The box measures **60 × 40 × 15 mm** between fold lines. The largest piece needs a clear 60 × 124 mm cutting area, and the tray needs 70 × 90 mm. Check the machine's usable area after margins. Cut one tray and one sleeve. There is no sign-in or purchase required for these files.
 
 | Inner tray | Outer sleeve | Scale test |
@@ -13,6 +15,20 @@ The box measures **60 × 40 × 15 mm** between fold lines. The largest piece nee
 [**Download just the blade test SVG**](1-PERF-blade/3-sample-x1-40x35mm.svg?raw=true)
 
 Check for 13 separate cuts on the center line. Each cut is 1.6 mm with a 1.2 mm bridge to the next cut. The two halves should stay attached, with the fold 17.5 mm from the long edge. If your software joins these lines or merges scoring and cutting, stop before using the full pattern.
+
+### Check an import before using cardstock
+
+[Open the free size and operation check](https://dashbridge.comet-mink-8698.chatgpt.site/import-check?utm_source=github) or extract the ZIP and open CHECK-IMPORT.html offline. Select the correct piece and folder, then enter the outer dimensions and the operation shown in your preview. This manual check cannot inspect paths in your cutter software.
+
+| Preview | Action |
+| --- | --- |
+| 30 × 26.25 mm test piece | 75% scale. Reimport at 100% and verify both axes. |
+| 1,016 × 889 mm | Check the DXF import unit. Choose millimetres. |
+| 35 × 40 mm | Confirm the piece was rotated 90°. |
+| Solid center line assigned to Cut | Stop. Assign Score or use the PERF file with separated cuts. |
+| Duplicate outlines or missing layers | Clear the import. Load only one file. Confirm the preview before testing on scrap. |
+
+Physical cutting and individual cutter applications remain unverified.
 
 1. Pick one folder and one format. The ZIP includes SVG and DXF for both methods. Use millimeters and keep the layers in position. If the test piece imports at a different size, correct the scale before cutting.
 2. With only a blade, choose **PERF**. Blue lines are separate short cuts with real gaps. Disable automatic joining. With a scoring tool, choose **SCORE** and assign solid blue lines to scoring. Cutting these lines would separate the panels. Black outlines are cut last.
