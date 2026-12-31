@@ -6,7 +6,7 @@
 
 The box measures **60 × 40 × 15 mm** between fold lines. The largest piece needs a clear 60 × 124 mm cutting area, and the tray needs 70 × 90 mm. Check the machine's usable area after margins. Cut one tray and one sleeve. There is no sign-in or purchase required for these files.
 
-| Inner tray | Outer sleeve | Scale test |
+| Inner tray | Outer sleeve | SCORE preview · never cut the solid fold |
 | --- | --- | --- |
 | ![Tray](2-SCORE-tool/1-tray-x1-70x90mm-SCORE-DO-NOT-CUT-BLUE.svg) | ![Sleeve](2-SCORE-tool/2-sleeve-x1-60x124mm-SCORE-DO-NOT-CUT-BLUE.svg) | ![Test piece](2-SCORE-tool/3-sample-x1-40x35mm-SCORE-DO-NOT-CUT-BLUE.svg) |
 
@@ -20,9 +20,11 @@ Print a plain-paper proof at Actual Size. The scale bar must be 50 mm. If it is 
 
 ## Start with the 40 × 35 mm test piece
 
-[**Download just the blade test SVG**](1-PERF-blade/3-sample-x1-40x35mm.svg?raw=true)
+[**Download just the blade test SVG**](1-PERF-blade/3-sample-x1-40x35mm.svg?raw=true) · [Check both dimensions and the cut count](https://dashbridge.comet-mink-8698.chatgpt.site/drawer-box-template?utm_source=github#blade-check)
 
-Check for 13 separate cuts on the center line. Each cut is 1.6 mm with a 1.2 mm bridge to the next cut. The two halves should stay attached, with the fold 17.5 mm from the long edge. If your software joins these lines or merges scoring and cutting, stop before using the full pattern.
+1. Import the **PERF** test once at 100%. Measure the landscape outline without stroke or page margins. Expect **40 × 35 mm** (about **1.5748 × 1.3780 in**). Check both axes.
+2. Zoom in on the blade preview. Count **13 cuts** of 1.6 mm and **12 uncut bridges** of 1.2 mm. The row is 17.5 mm from the long edge, with 2.4 mm clear at each end. Verify a single pass.
+3. If any gap closes or a cut is missing, **stop**. Disable auto-join and reimport the PERF file once. Never cut a solid fold. Always test on scrap first. The two halves must stay connected.
 
 ### Check an import before using cardstock
 
@@ -30,6 +32,7 @@ Check for 13 separate cuts on the center line. Each cut is 1.6 mm with a 1.2 mm 
 
 | Preview | Action |
 | --- | --- |
+| 40 × 33 mm | Width is correct but height is 2 mm short. Reimport at 100% with proportions locked and check both dimensions. |
 | 30 × 26.25 mm test piece | 75% scale. Reimport at 100% and verify both axes. |
 | 1,016 × 889 mm | Check the DXF import unit. Choose millimetres. |
 | 35 × 40 mm | Confirm the piece was rotated 90°. |
