@@ -1,6 +1,6 @@
 # A sliding drawer box for a small cutting mat
 
-[**Download the free SVG + DXF kit**](./Sample-60x40x15.zip?raw=true) · [Read assembly notes in English and Chinese](START.txt) · [Check another size online](https://dashbridge.comet-mink-8698.chatgpt.site/?utm_source=github#check)
+[**Download the free SVG + DXF kit**](./Sample-60x40x15.zip?raw=true) · [Read assembly notes in English and Chinese](START.txt) · [Check paper for 12 boxes](#will-12-boxes-fit-on-your-paper)
 
 **Use Sample-60x40x15.zip for cutting.** The repository also keeps older filenames for existing links. Files with and without the SCORE-DO-NOT-CUT-BLUE suffix are the same drawings. Loading both can cause two passes over the same path. Never import the entire repository.
 
@@ -9,6 +9,16 @@ The box measures **60 × 40 × 15 mm** between fold lines. The largest piece nee
 | Inner tray | Outer sleeve | SCORE preview · never cut the solid fold |
 | --- | --- | --- |
 | ![Tray](2-SCORE-tool/1-tray-x1-70x90mm-SCORE-DO-NOT-CUT-BLUE.svg) | ![Sleeve](2-SCORE-tool/2-sleeve-x1-60x124mm-SCORE-DO-NOT-CUT-BLUE.svg) | ![Test piece](2-SCORE-tool/3-sample-x1-40x35mm-SCORE-DO-NOT-CUT-BLUE.svg) |
+
+## Will 12 boxes fit on your paper?
+
+[**Open the free sheet planner**](https://dashbridge.comet-mink-8698.chatgpt.site/?utm_source=github#check) and tap **Try 12 favor boxes**. The form starts with a different, single box. The example loads this ZIP’s **60 × 40 × 15 mm** box, 12 copies and a 3 mm gap. It assumes the entire 210 × 297 mm area is usable.
+
+1. For an A4 sheet, choose **A4** and enter the measured uncut margin on each edge in **mm**. A blank margin triggers a warning. If the edges differ, choose **Usable area in mm** and enter the clear rectangle after subtracting all margins once.
+2. Tap **Check fit for free**. With **5 mm** on each edge, the clear area is **200 × 287 mm**. Open **Layout preview**. Loads 1 and 2 each hold six sleeves. Loads 3 and 4 each hold six trays. That’s **12 sleeves + 12 trays on four sheets**, plus scrap for testing.
+3. To check the count yourself, rotate pieces as needed. Three rows of two 90 × 70 mm trays occupy **183 × 216 mm** with gaps. Four rows need **289 mm**, just 2 mm too long. Recheck after changing paper or margins.
+
+**“The tray cannot fit”** at 45 × 45 mm means even a split tray for this example is too large. Fewer copies won’t help. Use a larger measured area or reduce the box size and check again. Keep the ZIP at 100% for the original box. The planner previews layouts and does not change the drawings.
 
 ## Finish the box with a thank-you label
 
